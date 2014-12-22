@@ -11,4 +11,4 @@
 + Rank: ★★★★★
 + Tag: Scheme, Lisp, Abstraction, Methodology, Software Engineering, Compiler, Interpreter, Programming.
 + Reviews: 
-  + External Link: [《计算机程序的构造和解释（SICP）》讨论的核心问题是什么? - DeathKing 的回答 - 知乎](http://www.zhihu.com/question/26549715/answer/34336593)
+  + External Link: [《计算机程序的构造和解释（SICP）》讨论的核心问题是什么?](http://www.zhihu.com/question/26549715/answer/34336593)
