@@ -5,6 +5,9 @@
 + External Link:
   + Official Site: [Welcome to the SICP Web Site](http://mitpress.mit.edu/sicp/)
   + Douban Books: [计算机程序的构造和解释 (豆瓣)](http://book.douban.com/subject/1148282/)
++ Download Link:
+  + Full Text(Online): [Full Text](http://mitpress.mit.edu/sicp/full-text/book/book.html)
+  + 中文第二版：[《计算机程序的构造和解释》，第二版，裘宗燕 译。](http://pan.baidu.com/s/1jG9UyrW)
 
 ## Review by [DeathKing]
 
