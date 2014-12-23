@@ -8,7 +8,7 @@
 + Download Link:
   + 还是自己找吧。
 
-## Review by [DeathKing]
+## Review by [thzt]
 
 + Rank: ★★★★
 + Tag: 词法分析, 语法分析, 上下文相关分析, 解析器, 解释器, 编译器, ANTLR, Java.
