@@ -3,7 +3,7 @@
 + External Link:
   + [同像性](http://zh.wikipedia.org/zh/%E5%90%8C%E5%83%8F%E6%80%A7)
 + Download Link:
-  + PDF: http://ww2.cs.mu.oz.au/~todavies/lookup.pdf
+  + PDF: http://pan.baidu.com/s/1kTECo2V
 
 ## Review by [DeathKing]
 
