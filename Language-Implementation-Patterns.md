@@ -6,11 +6,12 @@
   + Official Site: [Language Implementation Patterns: Create Your Own Domain-Specific and General Programming Languages](https://pragprog.com/book/tpdsl/language-implementation-patterns)
   + Douban Books: [编程语言实现模式(豆瓣)](http://book.douban.com/subject/10482195/)
 + Download Link:
-  + 自己动手，丰衣足食
+  + http://pan.baidu.com/s/1mgHXXmK
 
 ## Review by [thzt]
 
 + Rank: ★★★★
++ Hard: ★★
 + Tag: 词法分析, 语法分析, 上下文相关分析, 解析器, 解释器, 编译器, ANTLR, Java.
 + Reviews: 
 
