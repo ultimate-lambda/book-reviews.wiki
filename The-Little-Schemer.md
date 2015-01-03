@@ -3,7 +3,7 @@
 ![](http://lambda.jstolarek.com/wp-content/uploads/2013/01/The_Little_Schemer.jpg)
 
 + External Link:
-  + Official Site: [The Little Schemer (Amazon)](http://www.amazon.com/The-Little-Schemer-4th-Edition/dp/0262560992)
+  + Amazon: [The Little Schemer (Amazon)](http://www.amazon.com/The-Little-Schemer-4th-Edition/dp/0262560992)
   + Douban Books: [The Little Schemer (豆瓣)](http://book.douban.com/subject/1632977/)
 + Download Link:
   + 英文第四版：[The Little Schemer ](http://pan.baidu.com/s/1hq3Tf1M)
