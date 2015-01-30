@@ -7,7 +7,7 @@
  + Douban Books: [Learn You a Haskell for Great Good](http://book.douban.com/subject/4934481/)
  + 中译本: [Haskell趣学指南](http://book.douban.com/subject/25803388/)
 
-## Review by [yitapi] (a.k.a. kkfred)
+## Review by [yitapi] -- a.k.a. kkfred
 
 + Ranking: ★★★★
 + Hardness: ★★★
