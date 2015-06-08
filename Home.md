@@ -12,6 +12,7 @@ Welcome to the book-reviews wiki!
 + [Essentials of Programming Languages](https://github.com/ultimate-lambda/book-reviews/wiki/Essentials-of-Programming-Languages)
 + [Programming Languages: Application and Interpretation](https://github.com/ultimate-lambda/book-reviews/wiki/Programming-Languages:-Application-and-Interpretation)
 + [Concepts in Programming Languages](https://github.com/ultimate-lambda/book-reviews/wiki/Concepts-in-Programming-Languages)
++ [Realm of Racket](https://github.com/ultimate-lambda/book-reviews/wiki/Realm-of-Racket)
 
 # Paper Reviews
 
