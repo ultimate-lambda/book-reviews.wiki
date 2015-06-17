@@ -1,7 +1,6 @@
 # Book Information
 
 ![](http://img4.douban.com/lpic/s27453769.jpg)
-![](http://img3.douban.com/lpic/s28020053.jpg)
 
 + External Link:
   + Douban Books: [Seven Concurrency Models in Seven Weeks(豆瓣)](http://book.douban.com/subject/25736606/)
@@ -82,7 +81,7 @@
 
 使得Web架构演变成前后端分离的形式，
 
-后端能提供并发服务，
+后端要能提供并发服务，
 
 这种要求越来越多。
 
@@ -122,7 +121,7 @@ Java，C#，PHP，采用了多线程的方式处理并发，
 
 函数式语言门槛高，执行效率偏低，这也是它的弱点。
 
-当然不能一概而论。
+当然也不能一概而论。
 
 <br/>
 
@@ -152,9 +151,9 @@ Java，C#，PHP，采用了多线程的方式处理并发，
 
 本来我对Go印象不好，
 
-但是发现它其实代表了一种并发模型，
+但是发现它其实代表了一种并发模型，也对它肃然起敬了，
 
-用同步的Channel来进行通信。
+它用同步的Channel来进行通信。
 
 <br/>
 
