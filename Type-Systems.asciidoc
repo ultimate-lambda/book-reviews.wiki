@@ -1,8 +1,3 @@
-# Book Information
-
-+ External Link:
-+ Download Link:
-
 ## Review by [thzt]
 
 + Rank: ★★★★
@@ -96,3 +91,4 @@ second-order类型系统，
 不学习类型系统，就无法讨论程序的类型是什么，
 
 正如，不学习BNF就无法讨论程序的语法一样。
+
