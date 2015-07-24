@@ -110,6 +110,16 @@ call stack和call graph的演变。
 
 <br/>
 
+很多书提到了尾调用和尾调用优化，
+
+但是似乎都没有讲明白，还总是和continuation扯到一块，
+
+本书不然，尾调用优化的精髓在于对返回到哪个状态的处理，
+
+讲的透彻明白。
+
+<br/>
+
 CPS讲的最多的还是EOPL和Compiling with continuation，
 
 这两本。
