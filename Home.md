@@ -2,7 +2,7 @@ Welcome to the book-reviews wiki!
 
 # Book Reviews
 
-+ [The Structure And Interpretation of Computer Programs](https://github.com/ultimate-lambda/book-reviews/wiki/The-Structure-And-Interpretation-of-Computer-Programs)
++ [计算机程序的构造和解释（The Structure And Interpretation of Computer Programs）](https://github.com/ultimate-lambda/book-reviews/wiki/The-Structure-And-Interpretation-of-Computer-Programs)
 + [编程语言实现模式](https://github.com/ultimate-lambda/book-reviews/wiki/%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E5%AE%9E%E7%8E%B0%E6%A8%A1%E5%BC%8F)
 + [The Little Schemer](https://github.com/ultimate-lambda/book-reviews/wiki/The-Little-Schemer)
 + [算法](https://github.com/ultimate-lambda/book-reviews/wiki/%E7%AE%97%E6%B3%95)
@@ -20,6 +20,7 @@ Welcome to the book-reviews wiki!
 + [Rust Essentials](https://github.com/ultimate-lambda/book-reviews/wiki/Rust-Essentials)
 + [Type Systems](https://github.com/ultimate-lambda/book-reviews/wiki/Type-Systems)
 + [An Introduction to Scheme and its Implementation](https://github.com/ultimate-lambda/book-reviews/wiki/An-Introduction-to-Scheme-and-its-Implementation)
++ [面向对象设计实践指南：Ruby语言描述（Practical Object Oriented Design In Ruby An Agile Primer）](https://github.com/ultimate-lambda/book-reviews/wiki/%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1%E8%AE%BE%E8%AE%A1%E5%AE%9E%E8%B7%B5%E6%8C%87%E5%8D%97%EF%BC%9ARuby%E8%AF%AD%E8%A8%80%E6%8F%8F%E8%BF%B0%EF%BC%88Practical-Object-Oriented-Design-In-Ruby---An-Agile-Primer%EF%BC%89)
 
 # Paper Reviews
 
