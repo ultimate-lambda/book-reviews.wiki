@@ -11,6 +11,11 @@
 
 ## Review by [DeathKing]
 
++ Rank: ★★★★
++ Hard: ★★
++ Tag: Ruby, Design Pattern, Object Oriented, Design Pattern, Object Oriented Design.
++ Reviews:
+
 [Sandi Metz](http://www.sandimetz.com/) 也算是 Ruby 社区一位活跃的布道者了，她在 RailsConf 上的发言总能引人入胜，让人直呼过瘾。直到看到 Metz 在 Rails 2015 上的演讲 [Nothing is Something](https://www.youtube.com/watch?v=OMPfEXIlTVE) 之前，我一直以为我懂 OOP ，而事实上，我的三观又彻底的被摧毁了一次，直到此刻，我才顿悟“消息传递”的真正意义。
 
 实际上，我以前一直对 Design Pattern 没有什么好感而一直不屑于使用它们。在最近研读 Puppet 源码的过程中，我了解到了控制反转（Inversion of Control）、空对象模式（Null Object Pattern）和工厂模式（Factory Pattern）等模式。我发现，恰当地使用这些模式，可以提高程序的灵活性、可重用性等，我又一次被震撼了。
