@@ -1,3 +1,17 @@
+# Book Information
+
++ External Link:
+  + Douban Books: [Concepts in Programming Languages(豆瓣)](http://book.douban.com/subject/2587705/)
+
+## Review by [Miller Cool]
+
++ Rank: ★★★★
++ Hard: ★★★
++ Tag: 函数式，Lambda演算，指称语义，Lambda理论
++ Reviews: 
+
+<br/>
+
 H.P.Barendregt的这本书是有名的“砖头书”，大部头，很多人只闻其名，但一翻开就惧了。
 
 说实话，这本书不适合学习。但这本书的最大特点是“严格”。在同类的关于lambda演算的语法及语义的书中，这本书基本是最严格的一本。如果你对严格的东西情有独钟的话，并且也想透彻了解一下无类型的lambda演算的方方面面的话，不妨试试。也许同我一样，你会因读这本书对无类型lambda演算感起兴趣来，并决定以它作为自己从事专门研究的领域。当然，同我一样，你首先会被一些数学公式吓倒，但只有穿透这些数学公式，你才能了解其中的本相。
