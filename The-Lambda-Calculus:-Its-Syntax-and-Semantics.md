@@ -1,4 +1,4 @@
-## Review by [Miller Cool]
+## Review by [Miller]
 
 + Rank: ★★★★
 + Hard: ★★
