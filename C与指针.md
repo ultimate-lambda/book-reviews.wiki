@@ -11,7 +11,7 @@
 ## Review by [thzt]
 
 + Rank: ★★★★
-+ Hard: ★★★
++ Hard: ★★
 + Tag: C语言，指针，数组，函数，数据结构
 + Reviews: 
 
