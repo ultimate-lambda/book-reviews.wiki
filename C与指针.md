@@ -4,7 +4,7 @@
 
 + External Link:
   + Official Site: 
-  + Douban Books: [λ演算的语法和语义(豆瓣)](http://book.douban.com/subject/3012360/)
+  + Douban Books: [C与指针（第2版）(豆瓣)](http://book.douban.com/subject/3012360/)
 + Download Link:
   + 
 
