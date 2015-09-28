@@ -1,3 +1,13 @@
+# Book Information
+
+![](http://img4.douban.com/mpic/s28051137.jpg)
+
++ External Link:
+  + Official Site: 
+  + Douban Books: [λ演算的语法和语义(豆瓣)](http://book.douban.com/subject/26369272/)
++ Download Link:
+  + 
+
 ## Review by [Miller]
 
 + Rank: ★★★★
