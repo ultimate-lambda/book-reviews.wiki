@@ -4,14 +4,14 @@
 
 + External Link:
   + Official Site: 
-  + Douban Books: [C与指针（第2版）(豆瓣)](http://book.douban.com/subject/3012360/)
+  + Douban Books: [λ演算的语法和语义(豆瓣)](http://book.douban.com/subject/3012360/)
 + Download Link:
   + 
 
 ## Review by [thzt]
 
 + Rank: ★★★★
-+ Hard: ★★
++ Hard: ★★★
 + Tag: C语言，指针，数组，函数，数据结构
 + Reviews: 
 
