@@ -1,11 +1,10 @@
 ## Review by [Miller Cool]
 
-Rank: ★★★★
-Hard: ★★★
-Tag: 函数式，Lambda演算，指称语义，Lambda理论
-Reviews: 
++ Rank: ★★★★
++ Hard: ★★★
++ Tag: 函数式，Lambda演算，指称语义，Lambda理论
++ Reviews：
 
-<br/>
 
 H.P.Barendregt的这本书是有名的“砖头书”，大部头，很多人只闻其名，但一翻开就惧了。
 
