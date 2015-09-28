@@ -1,7 +1,8 @@
 # Book Information
 
+![]()
+
 + External Link:
-  + Douban Books: [Concepts in Programming Languages(豆瓣)](http://book.douban.com/subject/2587705/)
 
 ## Review by [Miller Cool]
 
