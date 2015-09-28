@@ -1,7 +1,7 @@
 ## Review by [Miller Cool]
 
 + Rank: ★★★★
-+ Hard: ★★★
++ Hard: ★★
 + Tag: 函数式，Lambda演算，指称语义，Lambda理论
 + Reviews：
 
