@@ -7,14 +7,15 @@
 
 ## Review by [thzt]
 
-+ Rank: ★★★★★
-+ Hard: ★★★★
++ Rank: ★★★★
++ Hard: ★★★★★
 + Tag: 对象，箭头，函子，自然变换，函子范畴，Monad，幺半群
 + Reviews:
 
 <br/>
 
 『A monad is just a monoid in the category of endofunctors,
+
 what's the problem?』
 
 <br/>
